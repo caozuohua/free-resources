@@ -1,688 +1,688 @@
 {
-  "generated_at": "2026-12-07T17:44:06Z",
+  "generated_at": "2026-12-14T23:44:02Z",
   "total": 97,
   "alive": 94,
   "dead": 3,
   "unknown": 0,
   "results": {
-    "Modal": {
+    "Lightning AI Studio": {
       "status": "active",
-      "response_time_ms": 160,
+      "response_time_ms": 151,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "Google Cloud Vertex AI": {
       "status": "active",
-      "response_time_ms": 232,
+      "response_time_ms": 219,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Lightning AI Studio": {
-      "status": "active",
-      "response_time_ms": 237,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Lambda Cloud": {
-      "status": "active",
-      "response_time_ms": 238,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Vast.ai": {
-      "status": "active",
-      "response_time_ms": 118,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "RunPod Community Cloud": {
-      "status": "active",
-      "response_time_ms": 301,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Google Colab Pro+": {
-      "status": "active",
-      "response_time_ms": 103,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Hugging Face Spaces": {
-      "status": "active",
-      "response_time_ms": 338,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "TPU Research Cloud": {
-      "status": "active",
-      "response_time_ms": 118,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "Google Colab": {
       "status": "active",
-      "response_time_ms": 192,
+      "response_time_ms": 98,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "OpenRouter": {
-      "status": "active",
-      "response_time_ms": 82,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Deepnote": {
-      "status": "active",
-      "response_time_ms": 164,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "AWS Activate / AWS Educate": {
-      "status": "active",
-      "response_time_ms": 266,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Google Colab Pro": {
-      "status": "active",
-      "response_time_ms": 194,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Noteable": {
-      "status": "active",
-      "response_time_ms": 218,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "OpenAI": {
-      "status": "active",
-      "response_time_ms": 71,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Kaggle Notebooks": {
+    "Lambda Cloud": {
       "status": "active",
       "response_time_ms": 294,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "Saturn Cloud": {
+    "Vast.ai": {
       "status": "active",
-      "response_time_ms": 350,
+      "response_time_ms": 179,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "Azure for Students / Azure Free Account": {
+    "TPU Research Cloud": {
       "status": "active",
-      "response_time_ms": 453,
+      "response_time_ms": 125,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "Hugging Face Inference API": {
+    "Modal": {
       "status": "active",
-      "response_time_ms": 126,
+      "response_time_ms": 384,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "Gradient by Paperspace": {
+    "Hugging Face Spaces": {
       "status": "active",
-      "response_time_ms": 429,
+      "response_time_ms": 436,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Google Colab Pro+": {
+      "status": "active",
+      "response_time_ms": 121,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Noteable": {
+      "status": "active",
+      "response_time_ms": 115,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "AWS Activate / AWS Educate": {
+      "status": "active",
+      "response_time_ms": 304,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "RunPod Community Cloud": {
+      "status": "active",
+      "response_time_ms": 532,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "OpenRouter": {
+      "status": "active",
+      "response_time_ms": 152,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Kaggle Notebooks": {
+      "status": "active",
+      "response_time_ms": 316,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "OpenAI": {
+      "status": "active",
+      "response_time_ms": 117,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Google Colab Pro": {
+      "status": "active",
+      "response_time_ms": 307,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Deepnote": {
+      "status": "active",
+      "response_time_ms": 518,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "Cohere": {
       "status": "active",
-      "response_time_ms": 216,
+      "response_time_ms": 317,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Groq": {
-      "status": "active",
-      "response_time_ms": 250,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "Google Gemini": {
       "status": "active",
-      "response_time_ms": 377,
+      "response_time_ms": 395,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Groq": {
+      "status": "active",
+      "response_time_ms": 231,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "Together AI": {
       "status": "active",
-      "response_time_ms": 308,
+      "response_time_ms": 299,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "Deepinfra": {
+    "Gradient by Paperspace": {
       "status": "active",
-      "response_time_ms": 127,
+      "response_time_ms": 695,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "DeepSeek": {
       "status": "active",
       "response_time_ms": 0,
       "failure_count": 0,
       "error": "HTTP 403 (reachable, access restricted)",
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "SambaNova": {
+    "Saturn Cloud": {
       "status": "active",
-      "response_time_ms": 128,
+      "response_time_ms": 651,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Azure for Students / Azure Free Account": {
+      "status": "active",
+      "response_time_ms": 810,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Deepinfra": {
+      "status": "active",
+      "response_time_ms": 130,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "Fireworks AI": {
       "status": "active",
-      "response_time_ms": 274,
+      "response_time_ms": 305,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "Cerebras": {
+    "SambaNova": {
       "status": "active",
-      "response_time_ms": 172,
+      "response_time_ms": 148,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "Replicate": {
+    "Hugging Face Inference API": {
       "status": "active",
-      "response_time_ms": 280,
+      "response_time_ms": 389,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "AnyScale": {
-      "status": "active",
-      "response_time_ms": 300,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Novita AI": {
-      "status": "active",
-      "response_time_ms": 290,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "Perplexity": {
       "status": "active",
-      "response_time_ms": 525,
+      "response_time_ms": 469,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "AnyScale": {
+      "status": "active",
+      "response_time_ms": 472,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Cerebras": {
+      "status": "active",
+      "response_time_ms": 456,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Replicate": {
+      "status": "active",
+      "response_time_ms": 600,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "Mistral AI": {
       "status": "active",
-      "response_time_ms": 866,
+      "response_time_ms": 1177,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Novita AI": {
+      "status": "active",
+      "response_time_ms": 711,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "Cloudflare Workers AI": {
       "status": "active",
-      "response_time_ms": 552,
+      "response_time_ms": 582,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "智谱 GLM": {
       "status": "active",
-      "response_time_ms": 713,
+      "response_time_ms": 607,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "零一万物 Yi": {
       "status": "active",
-      "response_time_ms": 369,
+      "response_time_ms": 123,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "字节跳动火山引擎": {
-      "status": "active",
-      "response_time_ms": 1285,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "腾讯混元": {
-      "status": "active",
-      "response_time_ms": 1194,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "AWS Bedrock": {
-      "status": "active",
-      "response_time_ms": 111,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "阿里巴巴 DashScope": {
       "status": "active",
-      "response_time_ms": 1463,
+      "response_time_ms": 1485,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "字节跳动火山引擎": {
+      "status": "active",
+      "response_time_ms": 1543,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "讯飞星火": {
       "status": "active",
-      "response_time_ms": 1255,
+      "response_time_ms": 1193,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "Ollama": {
+    "AWS Bedrock": {
       "status": "active",
-      "response_time_ms": 113,
+      "response_time_ms": 127,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "Azure AI": {
+    "腾讯混元": {
       "status": "active",
-      "response_time_ms": 387,
+      "response_time_ms": 1574,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "LM Studio": {
-      "status": "active",
-      "response_time_ms": 165,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "vLLM": {
-      "status": "active",
-      "response_time_ms": 380,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "LocalAI": {
-      "status": "active",
-      "response_time_ms": 521,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "GPT4All": {
-      "status": "active",
-      "response_time_ms": 302,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "百度千帆": {
       "status": "dead",
       "response_time_ms": 0,
-      "failure_count": 22,
+      "failure_count": 23,
       "error": "HEAD HTTP 404; GET HTTP 404",
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "Jan": {
+    "Ollama": {
       "status": "active",
-      "response_time_ms": 425,
+      "response_time_ms": 315,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "llama.cpp": {
-      "status": "active",
-      "response_time_ms": 846,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Silicon Flow": {
-      "status": "active",
-      "response_time_ms": 2538,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "KoboldCPP": {
-      "status": "active",
-      "response_time_ms": 494,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "月之暗面 Moonshot": {
       "status": "active",
-      "response_time_ms": 2619,
+      "response_time_ms": 2008,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "text-generation-webui": {
+    "Silicon Flow": {
       "status": "active",
-      "response_time_ms": 543,
+      "response_time_ms": 2209,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Azure AI": {
+      "status": "active",
+      "response_time_ms": 424,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "LM Studio": {
+      "status": "active",
+      "response_time_ms": 163,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "vLLM": {
+      "status": "active",
+      "response_time_ms": 336,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "阶跃星辰 StepFun": {
+      "status": "active",
+      "response_time_ms": 1541,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "llama.cpp": {
+      "status": "active",
+      "response_time_ms": 566,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Jan": {
+      "status": "active",
+      "response_time_ms": 226,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "LocalAI": {
+      "status": "active",
+      "response_time_ms": 451,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "百川智能": {
+      "status": "active",
+      "response_time_ms": 1851,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "KoboldCPP": {
+      "status": "active",
+      "response_time_ms": 359,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "Open WebUI": {
       "status": "active",
-      "response_time_ms": 515,
+      "response_time_ms": 341,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "Aphrodite Engine": {
       "status": "dead",
       "response_time_ms": 0,
-      "failure_count": 22,
+      "failure_count": 23,
       "error": "HEAD HTTP 404; GET HTTP 404",
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "Replit": {
+    "GPT4All": {
       "status": "active",
-      "response_time_ms": 55,
+      "response_time_ms": 534,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "TabbyML": {
-      "status": "active",
-      "response_time_ms": 486,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "GitHub Codespaces": {
-      "status": "active",
-      "response_time_ms": 221,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "Oracle Cloud Free Tier": {
       "status": "active",
-      "response_time_ms": 242,
+      "response_time_ms": 138,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "AWS Free Tier": {
+    "text-generation-webui": {
       "status": "active",
-      "response_time_ms": 53,
+      "response_time_ms": 455,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Replit": {
+      "status": "active",
+      "response_time_ms": 89,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "ComfyUI": {
       "status": "active",
-      "response_time_ms": 670,
+      "response_time_ms": 466,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "Llamafile": {
-      "status": "active",
-      "response_time_ms": 665,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Google Cloud Shell": {
-      "status": "active",
-      "response_time_ms": 182,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Fly.io": {
-      "status": "active",
-      "response_time_ms": 139,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Render": {
-      "status": "active",
-      "response_time_ms": 107,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Railway": {
-      "status": "active",
-      "response_time_ms": 120,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Deno Deploy": {
-      "status": "active",
-      "response_time_ms": 59,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Google Cloud Free Tier": {
-      "status": "active",
-      "response_time_ms": 203,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "GitHub": {
-      "status": "active",
-      "response_time_ms": 60,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "百川智能": {
-      "status": "active",
-      "response_time_ms": 2472,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "ExLlamaV2": {
-      "status": "active",
-      "response_time_ms": 563,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Visual Studio Code": {
-      "status": "active",
-      "response_time_ms": 97,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Azure Free Account": {
-      "status": "active",
-      "response_time_ms": 281,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "PyCharm Community": {
-      "status": "active",
-      "response_time_ms": 98,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Supabase": {
-      "status": "active",
-      "response_time_ms": 81,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "MiniMax": {
-      "status": "active",
-      "response_time_ms": 2848,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Hugging Face Hub": {
-      "status": "active",
-      "response_time_ms": 17,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Vercel": {
-      "status": "active",
-      "response_time_ms": 107,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Google BigQuery Sandbox": {
-      "status": "active",
-      "response_time_ms": 177,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "DagsHub": {
+    "AWS Free Tier": {
       "status": "active",
       "response_time_ms": 82,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "Netlify": {
+    "GitHub Codespaces": {
       "status": "active",
-      "response_time_ms": 118,
+      "response_time_ms": 175,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "Koyeb": {
+    "Llamafile": {
       "status": "active",
-      "response_time_ms": 268,
+      "response_time_ms": 452,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "TabbyML": {
+      "status": "active",
+      "response_time_ms": 457,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Google Cloud Free Tier": {
+      "status": "active",
+      "response_time_ms": 150,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Google Cloud Shell": {
+      "status": "active",
+      "response_time_ms": 222,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Render": {
+      "status": "active",
+      "response_time_ms": 82,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "GitHub": {
+      "status": "active",
+      "response_time_ms": 17,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "MiniMax": {
+      "status": "active",
+      "response_time_ms": 2319,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "PyCharm Community": {
+      "status": "active",
+      "response_time_ms": 86,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "ExLlamaV2": {
+      "status": "active",
+      "response_time_ms": 465,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Deno Deploy": {
+      "status": "active",
+      "response_time_ms": 189,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "Northflank": {
       "status": "active",
-      "response_time_ms": 272,
+      "response_time_ms": 185,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "GitLab": {
+    "Fly.io": {
       "status": "active",
-      "response_time_ms": 154,
+      "response_time_ms": 314,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "阶跃星辰 StepFun": {
+    "Railway": {
       "status": "active",
-      "response_time_ms": 2591,
+      "response_time_ms": 286,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "Cloudflare Workers": {
+    "Visual Studio Code": {
       "status": "active",
-      "response_time_ms": 121,
+      "response_time_ms": 202,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "Upstash Redis": {
+    "Google BigQuery Sandbox": {
       "status": "active",
-      "response_time_ms": 159,
+      "response_time_ms": 163,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Supabase": {
+      "status": "active",
+      "response_time_ms": 97,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Hugging Face Hub": {
+      "status": "active",
+      "response_time_ms": 40,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Vercel": {
+      "status": "active",
+      "response_time_ms": 113,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Netlify": {
+      "status": "active",
+      "response_time_ms": 114,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "PlanetScale": {
       "status": "active",
-      "response_time_ms": 209,
+      "response_time_ms": 114,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Azure Free Account": {
+      "status": "active",
+      "response_time_ms": 495,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "DagsHub": {
+      "status": "active",
+      "response_time_ms": 176,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Cloudflare Workers": {
+      "status": "active",
+      "response_time_ms": 211,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "GitLab": {
+      "status": "active",
+      "response_time_ms": 239,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Upstash Redis": {
+      "status": "active",
+      "response_time_ms": 184,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "Tailscale": {
       "status": "active",
-      "response_time_ms": 200,
+      "response_time_ms": 152,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "Koyeb": {
+      "status": "active",
+      "response_time_ms": 523,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "Neon Postgres": {
       "status": "active",
-      "response_time_ms": 234,
+      "response_time_ms": 253,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
-    },
-    "Sentry": {
-      "status": "active",
-      "response_time_ms": 356,
-      "failure_count": 0,
-      "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "Weights & Biases": {
       "status": "active",
-      "response_time_ms": 470,
+      "response_time_ms": 379,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
-    "MongoDB Atlas": {
+    "Sentry": {
       "status": "active",
-      "response_time_ms": 988,
+      "response_time_ms": 347,
       "failure_count": 0,
       "error": null,
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
     },
     "Colab Enterprise": {
       "status": "dead",
       "response_time_ms": 0,
-      "failure_count": 22,
+      "failure_count": 23,
       "error": "HEAD HTTP 404; GET HTTP 404",
-      "checked_at": "2026-12-07T17:44:06Z"
+      "checked_at": "2026-12-14T23:44:02Z"
+    },
+    "MongoDB Atlas": {
+      "status": "active",
+      "response_time_ms": 1267,
+      "failure_count": 0,
+      "error": null,
+      "checked_at": "2026-12-14T23:44:02Z"
     }
   }
 }
